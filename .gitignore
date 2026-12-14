@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+train_data.npy
+train_labels.npy
+test_data.npy
+test_labels.npy
